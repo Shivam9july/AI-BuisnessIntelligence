@@ -1,0 +1,7 @@
+streamlit
+pandas
+matplotlib
+mysql-connector-python
+google-generativeai
+faker
+python-dotenv
